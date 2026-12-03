@@ -1,0 +1,23 @@
+[
+  {
+    "id": "M01",
+    "name": "Garden paneer bowl",
+    "price": 290,
+    "description": "Grilled paneer, greens and lemon rice.",
+    "image": "paneer.webp"
+  },
+  {
+    "id": "M02",
+    "name": "Roasted vegetable thali",
+    "price": 340,
+    "description": "Seasonal vegetables, dal, rice and flatbread.",
+    "image": "thali.webp"
+  },
+  {
+    "id": "M03",
+    "name": "Mango yoghurt cup",
+    "price": 150,
+    "description": "Mango, yoghurt and toasted seeds.",
+    "image": "mango.webp"
+  }
+]
